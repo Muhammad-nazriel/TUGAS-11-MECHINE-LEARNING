@@ -40,7 +40,7 @@ wheels/
 Thumbs.db
 
 # Large files
-*.csv
+# *.csv  # Keep wine.csv for production
 *.pkl
 *.h5
 *.tar.gz
